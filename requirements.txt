@@ -1,0 +1,28 @@
+google-generativeai
+apscheduler
+pyngrok
+
+# API & Server
+fastapi
+uvicorn
+
+# ML & NLP
+torch
+transformers
+openai-whisper
+
+# LLM
+groq
+
+# Firebase
+firebase-admin
+
+# Utils
+python-dotenv
+pydantic
+numpy
+python-multipart
+huggingface-hub
+ffmpeg
+deepface tf-keras opencv-python
+pip install librosa

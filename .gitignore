@@ -1,0 +1,20 @@
+# Environment
+.env
+myenv/
+venv/
+__pycache__/
+*.pyc
+
+# Firebase credentials — NEVER push this
+firebase_credentials.json
+
+# Model weights — too large for GitHub
+model/best_model.pt
+model/
+
+# Temp audio files
+temp_audio/
+temp_video_audio/
+
+# Whisper cache
+~/.cache/whisper/
